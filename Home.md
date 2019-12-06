@@ -1,13 +1,19 @@
-# PHEX [![Build Status](https://travis-ci.org/Violin9906/phex.svg?branch=master)](https://travis-ci.org/Violin9906/phex)
+# PHEX 
+[![Build Status](https://travis-ci.org/Violin9906/phex.svg?branch=master)](https://travis-ci.org/Violin9906/phex)
+![GitHub](https://img.shields.io/github/license/Violin9906/phex)
+![Language](https://img.shields.io/badge/language-vue-green.svg)
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/Violin9906/phex)
+![GitHub last commit](https://img.shields.io/github/last-commit/Violin9906/phex)
+![GitHub issues](https://img.shields.io/github/issues-raw/Violin9906/phex)
+![GitHub All Releases](https://img.shields.io/github/downloads/Violin9906/phex/total)
+![GitHub stars](https://img.shields.io/github/stars/Violin9906/phex)
 
 > A Toolkit of College Physics Experiment
 
 ---
 
 ## Release Notes
-* `v 2.2.0-pre.1` `2019-02-03`单变量不确定度分析、线性回归分析的基本功能完成
-* `v 2.2.0-pre.4` `2019-02-04`单变量不确定度分析、线性回归分析、单变量数理统计的基本功能完成
-* `v 2.2.0-pre.5` `2019-02-25`修复一些细节问题
-* `v 2.2.0-pre.6` `2019-03-22`使用路由懒加载
-
-
+* `v2.2.0` 2019/12/6
+  * 添加持续集成系统
+  * 修复了一些bug
+  * 调整了部分页面内容
